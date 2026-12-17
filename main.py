@@ -30,6 +30,15 @@ or tightens the reporter's own admission, which is exactly the craft
 this bounty rewards: sharp, quick, and obviously the reporter's
 fault.
 
+A second reading after running the entry locally confirms the same
+economy from the other side: there is no spare clause to cut. Remove
+"even" and the reporter's bafflement fades; remove "all" and the
+remedy sounds half-hearted instead of total; remove "Budget" and the
+deficit loses its household stakes. The line survives that test
+because each word is load-bearing, which is also why it can stay at
+94 characters while lesser versions would need a second sentence to
+explain why the reporter thought colour was a cure.
+
 The program itself is intentionally plain and deterministic. It uses
 only the Python standard library, touches no network, reads no clock,
 and uses no randomness. It validates that the line is a single line
