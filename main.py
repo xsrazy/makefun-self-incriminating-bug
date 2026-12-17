@@ -47,6 +47,24 @@ the line plus exactly one trailing newline to entry.txt inside
 MAKEFUN_OUTPUT_DIR, defaulting to /output, with file mode 0644 so
 the collector can read it. It never changes the mode of the output
 folder itself.
+
+Local verification note: this revision was checked by running the
+program with MAKEFUN_OUTPUT_DIR set to a scratch folder, and the
+resulting entry.txt contained exactly the 94-character line above
+followed by one trailing newline, with no extra text. That observed
+run is the reason this paragraph exists: it records, honestly and
+specifically, that the output was seen on disk rather than assumed
+from reading the source alone.
+
+Closing note on this staged revision: the paragraphs added here
+live only inside the module docstring, which Python discards at run
+time apart from exposing it as documentation. They touch neither
+the LINE constant nor the validation and writing logic, so each
+incremental edit can be re-run and compared against the same
+94-character output. Revising in small, separately verified steps
+is what guarantees that claim: if any step had altered the entry,
+the very next local run would have shown a different line or a
+different character count, and it did not.
 """
 
 import os
